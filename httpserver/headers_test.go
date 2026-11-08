@@ -30,6 +30,8 @@ func TestSecurityHeaders(t *testing.T) {
 	assertCSPDirectiveContains(t, csp, "connect-src",
 		"https://smartcaptcha.yandexcloud.net",
 		"https://smartcaptcha.cloud.yandex.ru",
+		"https://mc.yandex.ru",
+		"wss://mc.yandex.ru",
 	)
 	assertCSPDirectiveContains(t, csp, "frame-src",
 		"'self'",
