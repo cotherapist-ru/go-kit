@@ -7,7 +7,7 @@
 ## Установка
 
 ```bash
-go get github.com/cotherapist-ru/go-kit@v0.2.1
+go get github.com/cotherapist-ru/go-kit@v0.3.0
 ```
 
 Module path совпадает с GitHub-репозиторием. Теги — semver с префиксом `v`.
@@ -28,6 +28,7 @@ Module path совпадает с GitHub-репозиторием. Теги — 
 | `github.com/cotherapist-ru/go-kit/captcha` | Yandex SmartCaptcha |
 | `github.com/cotherapist-ru/go-kit/ratelimit` | in-memory limiter (ограничение числа ключей) |
 | `github.com/cotherapist-ru/go-kit/clientip` | IP клиента за доверенными прокси (`TRUSTED_PROXIES`) |
+| `github.com/cotherapist-ru/go-kit/consent` | баннер cookie, ссылки на документы, счётчик Метрики после согласия |
 
 ## Пример
 
